@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Responsiva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="menu-mobile" aria-label="Menu mobile">
+    <a href="#inicio" aria-label="Início">⌂</a>
+    <a href="#sobre" aria-label="Sobre">ⓘ</a>
+    <a href="#contato" aria-label="Contato">✉</a>
+  </nav>
+
+  <aside class="menu-tablet" aria-label="Menu tablet">
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </aside>
+
+  <nav class="menu-desktop" aria-label="Menu desktop">
+    <a href="#inicio"><span>⌂</span>Início</a>
+    <a href="#sobre"><span>ⓘ</span>Sobre</a>
+    <a href="#contato"><span>✉</span>Contato</a>
+  </nav>
+
+  <main id="inicio">
+    <section class="conteudo">
+      <h1>Página Responsiva</h1>
+      <p>Esta página se adapta a diferentes tamanhos de tela usando media queries.</p>
+      <p>O menu, a cor de fundo, o tamanho dos textos e a imagem mudam conforme o dispositivo.</p>
+    </section>
+
+    <section class="imagens" aria-label="Imagem adaptativa">
+      <img class="imagem-mobile" src="mobile.svg" alt="Imagem para celular">
+      <img class="imagem-tablet" src="tablet.svg" alt="Imagem para tablet">
+      <img class="imagem-desktop" src="desktop.svg" alt="Imagem para computador">
+    </section>
+  </main>
+</body>
+</html>
